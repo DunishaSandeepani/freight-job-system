@@ -1,0 +1,77 @@
+SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at parse (D:\freight-job-system\backend\node_modules\body-parser\lib\types\json.js:91:21)
+    at D:\freight-job-system\backend\node_modules\body-parser\lib\read.js:162:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+    at invokeCallback (D:\freight-job-system\backend\node_modules\raw-body\index.js:238:16)
+    at done (D:\freight-job-system\backend\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (D:\freight-job-system\backend\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:509:28)
+    at endReadableNT (node:internal/streams/readable:1735:12)
+    at processTicksAndRejections (node:internal/process/task_queues:90:21)
+SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at parse (D:\freight-job-system\backend\node_modules\body-parser\lib\types\json.js:91:21)
+    at D:\freight-job-system\backend\node_modules\body-parser\lib\read.js:162:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+    at invokeCallback (D:\freight-job-system\backend\node_modules\raw-body\index.js:238:16)
+    at done (D:\freight-job-system\backend\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (D:\freight-job-system\backend\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:509:28)
+    at endReadableNT (node:internal/streams/readable:1735:12)
+    at processTicksAndRejections (node:internal/process/task_queues:90:21)
+SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at parse (D:\freight-job-system\backend\node_modules\body-parser\lib\types\json.js:91:21)
+    at D:\freight-job-system\backend\node_modules\body-parser\lib\read.js:162:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+    at invokeCallback (D:\freight-job-system\backend\node_modules\raw-body\index.js:238:16)
+    at done (D:\freight-job-system\backend\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (D:\freight-job-system\backend\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:509:28)
+    at endReadableNT (node:internal/streams/readable:1735:12)
+    at processTicksAndRejections (node:internal/process/task_queues:90:21)
+SMTP is not configured. Email was not sent; please notify manually.
+RequestError: Cannot insert duplicate key row in object 'dbo.AppUsers' with unique index 'UX_AppUsers_Username'. The duplicate key value is (dunisha).
+    at handleError (D:\freight-job-system\backend\node_modules\mssql\lib\tedious\request.js:411:15)
+    at Connection.emit (node:events:509:28)
+    at Connection.emit (D:\freight-job-system\backend\node_modules\tedious\src\connection.ts:1974:18)
+    at RequestTokenHandler.onErrorMessage (D:\freight-job-system\backend\node_modules\tedious\src\token\handler.ts:386:21)
+    at Readable.<anonymous> (D:\freight-job-system\backend\node_modules\tedious\src\token\token-stream-parser.ts:23:55)
+    at Readable.emit (node:events:509:28)
+    at addChunk (node:internal/streams/readable:563:12)
+    at readableAddChunkPushObjectMode (node:internal/streams/readable:540:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at nextAsync (node:internal/streams/from:205:22) {
+  code: 'EREQUEST',
+  originalError: Error: Cannot insert duplicate key row in object 'dbo.AppUsers' with unique index 'UX_AppUsers_Username'. The duplicate key value is (dunisha).
+      at handleError (D:\freight-job-system\backend\node_modules\mssql\lib\tedious\request.js:409:19)
+      at Connection.emit (node:events:509:28)
+      at Connection.emit (D:\freight-job-system\backend\node_modules\tedious\src\connection.ts:1974:18)
+      at RequestTokenHandler.onErrorMessage (D:\freight-job-system\backend\node_modules\tedious\src\token\handler.ts:386:21)
+      at Readable.<anonymous> (D:\freight-job-system\backend\node_modules\tedious\src\token\token-stream-parser.ts:23:55)
+      at Readable.emit (node:events:509:28)
+      at addChunk (node:internal/streams/readable:563:12)
+      at readableAddChunkPushObjectMode (node:internal/streams/readable:540:3)
+      at Readable.push (node:internal/streams/readable:395:5)
+      at nextAsync (node:internal/streams/from:205:22) {
+    info: ErrorMessageToken {
+      name: 'ERROR',
+      handlerName: 'onErrorMessage',
+      number: 2601,
+      state: 1,
+      class: 14,
+      message: "Cannot insert duplicate key row in object 'dbo.AppUsers' with unique index 'UX_AppUsers_Username'. The duplicate key value is (dunisha).",
+      serverName: 'MAINSERVER',
+      procName: '',
+      lineNumber: 2
+    }
+  },
+  number: 2601,
+  lineNumber: 2,
+  state: 1,
+  class: 14,
+  serverName: 'MAINSERVER',
+  procName: '',
+  precedingErrors: []
+}

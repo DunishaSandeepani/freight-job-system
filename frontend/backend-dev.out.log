@@ -1,0 +1,44 @@
+
+> freight-job-api@1.0.0 dev
+> ts-node-dev --respawn --transpile-only src/server.ts
+
+[INFO] 08:16:55 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.4.5)
+◇ injected env (19) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+Freight Job API running on http://localhost:5000
+[INFO] 08:28:19 Restarting: D:\freight-job-system\backend\src\server.ts has been modified
+◇ injected env (19) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+Freight Job API running on http://localhost:5000
+[INFO] 09:12:36 Restarting: D:\freight-job-system\backend\src\server.ts has been modified
+◇ injected env (19) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Freight Job API running on http://localhost:5000
+[INFO] 10:19:57 Restarting: D:\freight-job-system\backend\src\server.ts has been modified
+◇ injected env (19) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+Freight Job API running on http://localhost:5000
+[INFO] 10:20:25 Restarting: D:\freight-job-system\backend\src\server.ts has been modified
+◇ injected env (19) from .env // tip: ⌘ suppress logs { quiet: true }
+◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Freight Job API running on http://localhost:5000
+[INFO] 10:47:32 Restarting: D:\freight-job-system\backend\src\server.ts has been modified
+◇ injected env (19) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+Freight Job API running on http://localhost:5000
+[INFO] 10:53:33 Restarting: D:\freight-job-system\backend\src\server.ts has been modified
+◇ injected env (19) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+Freight Job API running on http://localhost:5000
+[INFO] 11:50:18 Restarting: D:\freight-job-system\backend\src\server.ts has been modified
+◇ injected env (19) from .env // tip: ⌘ suppress logs { quiet: true }
+◇ injected env (0) from .env // tip: ⌘ enable debugging { debug: true }
+Freight Job API running on http://localhost:5000
+[INFO] 11:50:45 Restarting: D:\freight-job-system\backend\src\server.ts has been modified
+◇ injected env (19) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+Freight Job API running on http://localhost:5000
+[INFO] 12:04:52 Restarting: D:\freight-job-system\backend\src\server.ts has been modified
+◇ injected env (19) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+Freight Job API running on http://localhost:5000

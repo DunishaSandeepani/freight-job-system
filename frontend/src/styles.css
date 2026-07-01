@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+}
+
+table th {
+  background: #f5f7fa;
+  white-space: nowrap;
+}
+
+table td,
+table th {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.job-report {
+  color: #111827;
+  font-family: Arial, sans-serif;
+  max-width: 850px;
+  margin: 0 auto;
+  background: #fff;
+}
+
+.report-title {
+  font-weight: 900 !important;
+  margin-bottom: 18px !important;
+  letter-spacing: 0 !important;
+}
+
+.report-section {
+  font-weight: 900 !important;
+  margin: 18px 0 8px !important;
+}
+
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 10px;
+  table-layout: fixed;
+}
+
+.report-table th,
+.report-table td {
+  border: 1px solid #111827;
+  padding: 9px 10px;
+  vertical-align: top;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.report-table th {
+  width: 18%;
+  background: #f3f4f6;
+  text-align: left;
+  font-weight: 900;
+}
+
+.report-table td {
+  font-weight: 700;
+}
+
+.charge-report-table td {
+  width: 16.66%;
+}
+
+.report-footer {
+  margin-top: 18px;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  #print-area,
+  #print-area * {
+    visibility: visible;
+  }
+
+  #print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    max-width: none;
+    padding: 18px;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .report-table th,
+  .report-table td {
+    border-color: #000;
+    font-size: 12px;
+    padding: 7px 8px;
+  }
+}
